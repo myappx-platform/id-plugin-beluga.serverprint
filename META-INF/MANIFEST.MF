@@ -1,6 +1,6 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
-Bundle-Name: beluga.serverprint
+Bundle-Name: iDempiere Plugin : beluga.serverprint
 Bundle-SymbolicName: beluga.serverprint
 Bundle-Version: 5.8.3.qualifier
 Service-Component: OSGI-INF/*.xml
@@ -9,7 +9,6 @@ Require-Bundle: org.adempiere.base;bundle-version="5.1.0",
  org.adempiere.ui.zk;bundle-version="5.1.0",
  org.adempiere.plugin.utils;bundle-version="5.1.0",
  org.adempiere.base.process;bundle-version="5.1.0",
- org.idempiere.webservices,
  zk,
  org.adempiere.report.jasper;bundle-version="5.1.0",
  net.sf.jasperreports.engine;bundle-version="6.3.1",
